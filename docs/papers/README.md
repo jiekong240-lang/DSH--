@@ -48,3 +48,5 @@ docs/papers/
 ---
 
 *首次落盘：2026-11-08（UTC+8）· 对齐「真能干活」复审结论*
+
+papers.jsonl 是全部已收论文的结构化总表，字段有 title、authors、url、arxiv_id、summary、tags、gap、tech_role、source、found_at，截至 2026-11-23 共 66 篇。
