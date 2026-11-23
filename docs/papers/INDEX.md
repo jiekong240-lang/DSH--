@@ -1,7 +1,7 @@
 # 文献总表（INDEX）
 
 > 按「干活缺口」归类。详细模块映射见 [`../references/CUA_FRONTIER_REFERENCES.md`](../references/CUA_FRONTIER_REFERENCES.md)。  
-> 更新：2026-11-21（UTC+8）
+> 更新：2026-11-23（UTC+8）
 
 ## 完成率 / 评测尺子
 
@@ -17,6 +17,8 @@
 | WindowsWorld | https://arxiv.org/abs/2604.27776 | Windows 跨应用专业工作流（181 题，78% 跨应用）；跨应用完成率 <21%，早期子目标易卡住 |
 | UIAnchor | https://arxiv.org/abs/2611.20753 | 动作前核验+动作后结果感知+定向恢复；L4 跨应用细粒度任务相对 GPT-4o / Mobile-Agent-v3 成功率提高 31.5% / 16.6% |
 | CANDID | https://arxiv.org/abs/2611.24977 | 本地 CUA 在易失败点过滤重复动作，全体一致才允许 DONE；OSWorld 成功率高于反馈式反思，开销很小 |
+| SWE-Recreation | https://arxiv.org/abs/2611.26311 | 纯像素+键鼠探索陌生应用再重建；54 应用 1,446 隐藏需求，前沿系统完整复现仅 22.9% |
+| PhoneWorld | https://arxiv.org/abs/2605.29486 | 真实 App 轨迹→可重置可验证 Android 环境（34 App）；程序化验证器判完成，补 AndroidWorld |
 
 ## 长程 / 续跑 / 规划
 
@@ -46,6 +48,7 @@
 | RIPPLE | https://arxiv.org/abs/2610.31276 | 把察觉-诊断-纠偏内化进单一自恢复策略；四项仓库级基准平均 +4.8 分，部署不再另挂批评者 |
 | CompAct-Bench | https://arxiv.org/abs/2611.25673 | 在成功轨迹中途压缩上下文再续跑，用下游完成率评压缩；失败常因状态被写歪而非只是漏信息 |
 | Harness Evolution（Beyond Weight Updates） | https://arxiv.org/abs/2611.25380 | 冻结策略、进化系统提示/工具 schema/技能库/规划脚手架；以少算力收回大部分权重特化增益，并可与 RL 叠加 |
+| Evolve Where It Matters | https://arxiv.org/abs/2611.25429 | 指令级覆盖区分写错/没照做，定点修技能并下一轮验证；任务完成 +25.6–30.4pp |
 
 ## 记忆 / 状态携带
 
@@ -64,6 +67,8 @@
 | GrepMem | https://arxiv.org/abs/2611.25123 | 明文完整日志 + grep 按需回召，不做有损摘要；ContextBench 95–97%，有损基线最高 21% |
 | How Much Should an Agent Remember? | https://arxiv.org/abs/2611.26361 | 该记多少取决于模型：DeepSeek-V3.2 全量指南任务完成 +9.5 个百分点；弱模型精选约 29 条优于全量 |
 | ARISE | https://arxiv.org/abs/2611.23588 | 从失败进化记忆、留出准确率上升才写入规则；SOP-Bench +10.9 个百分点，调用次数与输出 token 还略降 |
+| MINTEval | https://arxiv.org/abs/2605.18565 | 频繁更新干扰下的长程记忆尺子（含 GitHub 提交、状态追踪）；7 系统平均仅 27.9% |
+| MemFolder | https://arxiv.org/abs/2611.26427 | 结构引导合并记录+压缩上下文并用校验回填；Mem0 上记录减半保 99.0% 性能 |
 
 ## 成本约束级联路由
 
@@ -78,6 +83,8 @@
 | MARC（When the Cheapest Feasible Router Fails） | https://arxiv.org/abs/2611.20417 | 最便宜且审计通过的路由仍有 32.22% 部署违约；MARC-P 把条件失败降到 0.73% |
 | Timeout Cascades | https://arxiv.org/abs/2611.24324 | 先小模型、需要再升级大模型；总 GPU 小时最多降 33%，SWE-bench Verified 全部任务降 16.4%，不牺牲准确率 |
 | SkillBridge | https://arxiv.org/abs/2611.26256 | 先静态筛跨 OS 技能契约再按需验证修复；目标任务通过率 30.6%→38.4%，动态验证次数远少于全量盲跑 |
+| Stop Going in Circles | https://arxiv.org/abs/2611.25363 | 重复状态-动作对触发 LLM 短暂接管；ALFWorld/MapReader/TextWorld 成功率 +21.0%/+60.1%/+30.1%，成本远低于全程 LLM |
+| Harness-Zero | https://arxiv.org/abs/2609.24974 | 专用 harness 行为蒸馏进权重；去 harness 后成功率 23.3%→44.3%，token 少 27%–86% |
 
 ## 状态一致性 / 真绿 / 最小安全
 
@@ -126,3 +133,4 @@
 | [2026-11-17](batches/2026-11-17.md) | 双日检索新增 8 篇：验证判决跨抽象传输、块级环境搭建检查点、外置 SOP 验收门、会话再唤起时间状态、记忆遗忘门控、轨迹教师、Windows 跨应用尺子、GUI–工具路径编排 |
 | [2026-11-19](batches/2026-11-19.md) | 双日检索新增 10 篇：计划-动作一致性修复、GUI 证据接地尺子、跨应用动作核验与恢复、仓库环境进化 bootstrap、自恢复编码策略、期望落地过程记忆、过期检索评测、可审计记忆账本、路由部署承诺审计、Lucky Pass 轨迹评测 |
 | [2026-11-21](batches/2026-11-21.md) | 双日检索新增 10 篇：本地 CUA 循环/过早 DONE 干预、压缩后续跑完成率尺子、状态-证据交接、不忠实工作报告检测、超时级联降本、明文 grep 记忆、记忆用量部署教训、套件进化 bootstrap、跨 OS 技能修复、失败驱动自进化记忆 |
+| [2026-11-23](batches/2026-11-23.md) | 双日检索新增 7 篇：循环触发 LLM 接管降本、纯像素探索重建软件尺子、可验证手机 App 环境、指令级覆盖修技能、harness 蒸馏省 token、干扰下长程记忆尺子、记忆折叠降本 |
